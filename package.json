@@ -1,0 +1,47 @@
+{
+  "name": "@schema-lens/esbuild-material-symbols",
+  "version": "1.0.0",
+  "private": true,
+  "description": "esbuild plugin that bundles Material Symbols Outlined fonts cut down to the icons an app lists",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/schema-lens/esbuild-material-symbols.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "fontverter": "^2.1.0",
+    "harfbuzzjs": "^1.6.4",
+    "subset-font": "^2.10.0",
+    "yaml": "^2.9.1"
+  },
+  "peerDependencies": {
+    "esbuild": ">=0.25.0",
+    "material-symbols": ">=0.49.0"
+  },
+  "peerDependenciesMeta": {
+    "esbuild": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "esbuild": "0.28.2",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "material-symbols": "0.50.0"
+  }
+}

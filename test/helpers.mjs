@@ -60,9 +60,11 @@ export const inspectFont = async woff2 => {
   };
 
   const NOTDEF_GLYPH = 0;
+  const COPYRIGHT_NAME_ID = 0;
 
   return {
     axes: face.getAxisInfos(),
+    copyright: face.getName(COPYRIGHT_NAME_ID, 'en'),
     hasIcon: name => {
       const glyphIds = shapeToGlyphIds(name);
       return glyphIds.length === 1 && glyphIds[0] !== NOTDEF_GLYPH;

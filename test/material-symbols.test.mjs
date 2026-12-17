@@ -41,6 +41,10 @@ describe('materialSymbols', () => {
     assert.deepEqual(defaultFont.axes, {}, 'the variation axes are pinned');
     assert.deepEqual(emphasisFont.axes, {});
     assert.notDeepEqual(emphasisFont.iconPath('add'), defaultFont.iconPath('add'), 'the emphasis font has a higher grade');
+
+    for (const font of [defaultFont, emphasisFont]) {
+      assert.match(font.copyright, /Google LLC/, 'the upstream copyright stays');
+    }
   });
 
   it('declares both font faces with URLs relative to the bundle', async () => {

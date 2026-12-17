@@ -1,9 +1,9 @@
 {
   "name": "@schema-lens/esbuild-material-symbols",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "esbuild plugin that bundles Material Symbols Outlined fonts cut down to the icons an app lists",
-  "license": "UNLICENSED",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/schema-lens/esbuild-material-symbols.git"

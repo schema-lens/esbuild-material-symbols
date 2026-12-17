@@ -7,7 +7,7 @@ An esbuild plugin that bundles the [Material Symbols](https://fonts.google.com/i
 | `Material Symbols Outlined` | 0 | the `default` list |
 | `Material Symbols Outlined Emphasis` | 200 | the `high` list |
 
-The fonts are generated at build time from the [`material-symbols`](https://www.npmjs.com/package/material-symbols) package. The app imports a virtual module that adds their `@font-face` rules, and a browser only downloads a font once something on the page uses it.
+The fonts are generated at build time from the [`material-symbols`](https://www.npmjs.com/package/material-symbols) package, which is licensed under the Apache License 2.0. The app imports a virtual module that adds their `@font-face` rules, and a browser only downloads a font once something on the page uses it.
 
 ## Installation
 

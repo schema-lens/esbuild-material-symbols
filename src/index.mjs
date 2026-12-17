@@ -155,6 +155,7 @@ const createSubset = ({ truetype, findIconCodePoint }, iconNames, grade) => {
 
   return subsetFont(truetype, charactersToKeep, {
     targetFormat: 'woff2',
+    preserveNameIds: [13, 14], // keep license description and URL
     noLayoutClosure: true,
     variationAxes: { ...PINNED_AXES, GRAD: grade },
   });
